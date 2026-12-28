@@ -1,0 +1,1 @@
+PASS: exact gain=1 baseline; original EWMA parity; daily-arrival/weekly-use equivalence; future noninterference; known-gain arithmetic; category-noise masks; unchanged original factory and twin.

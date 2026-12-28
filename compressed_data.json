@@ -1,0 +1,57 @@
+[
+  {
+    "parts": [
+      "inventory_assimilation/results/ablation_runs.csv.gz.part01"
+    ],
+    "restored": "inventory_assimilation/results/ablation_runs.csv",
+    "sha256": "9d43670e505d9bf9e24bce9e02a4894a9d4d103512fcaeed217715ac30be9773"
+  },
+  {
+    "parts": [
+      "inventory_assimilation/results/robustness_runs.csv.gz.part01",
+      "inventory_assimilation/results/robustness_runs.csv.gz.part02"
+    ],
+    "restored": "inventory_assimilation/results/robustness_runs.csv",
+    "sha256": "d9277aede84ba1714cf08ebb545bdf95be6c17c48868631ccdfd9151423da1af"
+  },
+  {
+    "parts": [
+      "inventory_assimilation/results/test_runs.csv.gz.part01",
+      "inventory_assimilation/results/test_runs.csv.gz.part02",
+      "inventory_assimilation/results/test_runs.csv.gz.part03",
+      "inventory_assimilation/results/test_runs.csv.gz.part04"
+    ],
+    "restored": "inventory_assimilation/results/test_runs.csv",
+    "sha256": "39801656e7d65cbed07eb0fbebede64aa439cd6677a8cecf4a8f2a4c0c824fee"
+  },
+  {
+    "parts": [
+      "inventory_assimilation/results/thresholds_runs.csv.gz.part01",
+      "inventory_assimilation/results/thresholds_runs.csv.gz.part02"
+    ],
+    "restored": "inventory_assimilation/results/thresholds_runs.csv",
+    "sha256": "40b1be8ad6dc14f7fe1426edf5dc55359f06e2dd1c3bd134d0413d1889b17543"
+  },
+  {
+    "parts": [
+      "inventory_assimilation/results/training_runs.csv.gz.part01"
+    ],
+    "restored": "inventory_assimilation/results/training_runs.csv",
+    "sha256": "c856b73d4fc2ebcc9d71b3fd539ba284f1f8e71af50b9552c0992ccefdd57f74"
+  },
+  {
+    "parts": [
+      "inventory_assimilation/results/validation_runs.csv.gz.part01"
+    ],
+    "restored": "inventory_assimilation/results/validation_runs.csv",
+    "sha256": "6555c651b6949cf05502cbcd2c6848b6af32755f93ba172717f685c5308691c2"
+  },
+  {
+    "parts": [
+      "usda_extension/results/runs.csv.gz.part01",
+      "usda_extension/results/runs.csv.gz.part02"
+    ],
+    "restored": "usda_extension/results/runs.csv",
+    "sha256": "a2c26427934f97587eaa8566db9ee6cb89a4ede70444d77b36e7922d4fbeb948"
+  }
+]
