@@ -1,0 +1,97 @@
+{
+  "verification": {
+    "rows": 61440,
+    "maximum_material_balance_error": 5.968558980384843e-13,
+    "common_environments": true,
+    "same_coverage_within_frequency_pairs": true
+  },
+  "contrasts": {
+    "daily_assimilation": {
+      "conditions": 48,
+      "loss_classifications": {
+        "unresolved": 48
+      },
+      "state_mse_reduced": 48,
+      "loss_intervals_below_zero": 18,
+      "loss_intervals_above_zero": 0,
+      "service_comparable": 0
+    },
+    "daily_smoothing": {
+      "conditions": 144,
+      "loss_classifications": {
+        "unresolved": 91,
+        "relevant_reduction": 47,
+        "within_margin": 6
+      },
+      "state_mse_reduced": 0,
+      "loss_intervals_below_zero": 104,
+      "loss_intervals_above_zero": 4,
+      "service_comparable": 0
+    },
+    "frequency_by_assimilation": {
+      "conditions": 48,
+      "loss_classifications": {
+        "unresolved": 48
+      },
+      "state_mse_reduced": 22,
+      "loss_intervals_below_zero": 0,
+      "loss_intervals_above_zero": 0,
+      "service_comparable": 0
+    },
+    "frequency_by_smoothing": {
+      "conditions": 144,
+      "loss_classifications": {
+        "unresolved": 140,
+        "within_margin": 4
+      },
+      "state_mse_reduced": 0,
+      "loss_intervals_below_zero": 2,
+      "loss_intervals_above_zero": 3,
+      "service_comparable": 0
+    },
+    "fused_frequency": {
+      "conditions": 48,
+      "loss_classifications": {
+        "unresolved": 25,
+        "relevant_increase": 23
+      },
+      "state_mse_reduced": 48,
+      "loss_intervals_below_zero": 3,
+      "loss_intervals_above_zero": 24,
+      "service_comparable": 4
+    },
+    "reset_frequency": {
+      "conditions": 192,
+      "loss_classifications": {
+        "unresolved": 119,
+        "relevant_increase": 73
+      },
+      "state_mse_reduced": 192,
+      "loss_intervals_below_zero": 5,
+      "loss_intervals_above_zero": 95,
+      "service_comparable": 36
+    },
+    "weekly_assimilation": {
+      "conditions": 48,
+      "loss_classifications": {
+        "unresolved": 48
+      },
+      "state_mse_reduced": 16,
+      "loss_intervals_below_zero": 17,
+      "loss_intervals_above_zero": 0,
+      "service_comparable": 0
+    },
+    "weekly_smoothing": {
+      "conditions": 144,
+      "loss_classifications": {
+        "unresolved": 96,
+        "relevant_reduction": 42,
+        "within_margin": 6
+      },
+      "state_mse_reduced": 0,
+      "loss_intervals_below_zero": 86,
+      "loss_intervals_above_zero": 0,
+      "service_comparable": 0
+    }
+  }
+}
