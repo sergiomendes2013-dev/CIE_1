@@ -1,0 +1,130 @@
+{
+  "policy_runs": 65536,
+  "replications_per_condition": 128,
+  "within_profile_contrasts": 640,
+  "between_profile_contrasts": 128,
+  "endpoint_family_size": 768,
+  "profiles": {
+    "flat": {
+      "daily_assimilation": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 64
+        },
+        "state_mse_lower": 32
+      },
+      "frequency_by_assimilation": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 63,
+          "unresolved": 1
+        },
+        "state_mse_lower": 28
+      },
+      "fused_frequency": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 46,
+          "relevant_reduction": 12,
+          "unresolved": 5,
+          "relevant_increase": 1
+        },
+        "state_mse_lower": 64,
+        "service_comparable": 23,
+        "relevant_increase_and_service": 0,
+        "relevant_reduction_and_service": 0
+      },
+      "reset_frequency": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 47,
+          "relevant_reduction": 12,
+          "unresolved": 5
+        },
+        "state_mse_lower": 64,
+        "service_comparable": 22,
+        "relevant_increase_and_service": 0,
+        "relevant_reduction_and_service": 0
+      },
+      "weekly_assimilation": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 62,
+          "unresolved": 2
+        },
+        "state_mse_lower": 9
+      }
+    },
+    "usda_monthly": {
+      "daily_assimilation": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 64
+        },
+        "state_mse_lower": 32
+      },
+      "frequency_by_assimilation": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 64
+        },
+        "state_mse_lower": 30
+      },
+      "fused_frequency": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 49,
+          "relevant_reduction": 12,
+          "unresolved": 2,
+          "relevant_increase": 1
+        },
+        "state_mse_lower": 64,
+        "service_comparable": 23,
+        "relevant_increase_and_service": 0,
+        "relevant_reduction_and_service": 0
+      },
+      "reset_frequency": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 47,
+          "relevant_reduction": 12,
+          "unresolved": 5
+        },
+        "state_mse_lower": 64,
+        "service_comparable": 22,
+        "relevant_increase_and_service": 0,
+        "relevant_reduction_and_service": 0
+      },
+      "weekly_assimilation": {
+        "conditions": 64,
+        "raw_loss": {
+          "within_margin": 63,
+          "unresolved": 1
+        },
+        "state_mse_lower": 6
+      }
+    }
+  },
+  "noisy_daily_assimilation": {
+    "flat": {
+      "conditions": 32,
+      "mse_lower": 32
+    },
+    "usda_monthly": {
+      "conditions": 32,
+      "mse_lower": 32
+    }
+  },
+  "profile_by_frequency_loss_classification": {
+    "fused": {
+      "within_margin": 64
+    },
+    "reset": {
+      "within_margin": 64
+    }
+  },
+  "maximum_mass_error": 1.2505552149377765e-12,
+  "inference_unit": "Simulated paired shock path conditional on one fixed production profile",
+  "observed_plant_demand_used": false,
+  "runs_sha256": "a2c26427934f97587eaa8566db9ee6cb89a4ede70444d77b36e7922d4fbeb948"
+}
