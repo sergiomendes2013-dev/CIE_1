@@ -1,0 +1,70 @@
+{
+  "verification": {
+    "rows": 131072,
+    "maximum_material_balance_error": 5.115907697472721e-13,
+    "common_environments": true,
+    "same_coverage_within_frequency_pairs": true
+  },
+  "contrasts": {
+    "daily_assimilation": {
+      "conditions": 64,
+      "loss_classifications": {
+        "within_margin": 55,
+        "unresolved": 9
+      },
+      "state_mse_reduced": 32,
+      "loss_intervals_below_zero": 24,
+      "loss_intervals_above_zero": 0,
+      "service_comparable": 0
+    },
+    "frequency_by_assimilation": {
+      "conditions": 64,
+      "loss_classifications": {
+        "within_margin": 59,
+        "unresolved": 5
+      },
+      "state_mse_reduced": 26,
+      "loss_intervals_below_zero": 6,
+      "loss_intervals_above_zero": 2,
+      "service_comparable": 0
+    },
+    "fused_frequency": {
+      "conditions": 64,
+      "loss_classifications": {
+        "unresolved": 31,
+        "relevant_reduction": 15,
+        "within_margin": 10,
+        "relevant_increase": 8
+      },
+      "state_mse_reduced": 64,
+      "loss_intervals_below_zero": 33,
+      "loss_intervals_above_zero": 25,
+      "service_comparable": 18
+    },
+    "reset_frequency": {
+      "conditions": 64,
+      "loss_classifications": {
+        "unresolved": 33,
+        "within_margin": 12,
+        "relevant_reduction": 11,
+        "relevant_increase": 8
+      },
+      "state_mse_reduced": 64,
+      "loss_intervals_below_zero": 31,
+      "loss_intervals_above_zero": 21,
+      "service_comparable": 21
+    },
+    "weekly_assimilation": {
+      "conditions": 64,
+      "loss_classifications": {
+        "within_margin": 50,
+        "unresolved": 13,
+        "relevant_reduction": 1
+      },
+      "state_mse_reduced": 16,
+      "loss_intervals_below_zero": 22,
+      "loss_intervals_above_zero": 3,
+      "service_comparable": 0
+    }
+  }
+}
