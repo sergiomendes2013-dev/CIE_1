@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "policy_runs": 65536,
+  "replications": 128,
+  "elapsed_seconds": 1171.7718603610992,
+  "source_lock_verified": true,
+  "runs_sha256": "a2c26427934f97587eaa8566db9ee6cb89a4ede70444d77b36e7922d4fbeb948"
+}

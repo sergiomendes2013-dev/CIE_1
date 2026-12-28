@@ -1,0 +1,12 @@
+{
+  "annual_expected_product_totals_liters": [
+    14600.000000000038,
+    9125.000000000007
+  ],
+  "monthly_factors_positive": true,
+  "common_shocks_across_profiles": true,
+  "exact_gain_one_parity": true,
+  "future_event_noninterference": true,
+  "test_seed": 979900,
+  "test_seed_disjoint_from_evaluation": true
+}

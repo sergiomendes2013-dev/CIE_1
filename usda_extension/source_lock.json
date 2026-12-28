@@ -1,0 +1,19 @@
+{
+  "inventory_assimilation/analyze_observer.py": "926e05756f454c38601690eb787c07078a36db6d2e62fbc34d17450457d7583f",
+  "inventory_assimilation/assimilation.py": "0ff42198f9b0503bf8ed7539405b2bf8ba3e07a13ee2d83c845abfba1763878e",
+  "inventory_assimilation/experiment.py": "dd84eebd4c5c66e58bcfbb6fb6dfa94f87b97679a68614398e071eda31c26ad4",
+  "inventory_assimilation/factory.py": "a3a6b14f2ecec31943d8a1ba4b66cd73be3d4d04b5045d1e30968c0aa191931e",
+  "inventory_assimilation/measurement_ablation.py": "3e0def3d0e3babc4779ddea04a0c76d3501c615e24d96dcdeae7dd6b01e2d2ff",
+  "inventory_assimilation/reference/conditions.csv": "c5b6dc694791da609ecba820aadbf80075765e8e0bc0e755caccefa4432c8614",
+  "inventory_assimilation/run_observer.py": "438f8ec1e551f007d6f675ae25d747b24446fc89bf229ad842d1fd2a4c146751",
+  "inventory_assimilation/selected_gains.json": "85fe160f498d439c2d1047ed2b4608f6b6bbc8d7b913a666a7ed483c77d5a611",
+  "inventory_assimilation/twin.py": "0335564457bd6048b45c8693da4a956772ba058a7fafc28e38775c4ec54cb44b",
+  "usda_extension/analyze.py": "b45c9e961d40d8bc5925a1a8c27226402d7cf6594239b2afb72ee56d56812403",
+  "usda_extension/data/USDA_Ice_Cream_Monthly_Production.csv": "209b090a657f28f7d83fd8444aea2540da787df0bc04ab78acf436493eeceadf",
+  "usda_extension/data/dary0726.txt": "652a8a3cdfd2c440ff1a00d4a67f1b0696be36b7e99fb914cd4164ff136df52c",
+  "usda_extension/data/extract_usda_production.py": "0862d27d0a2380cdc6c5ab0e483043664f324a123c623c27d8b69f11fd0f32a3",
+  "usda_extension/extension.py": "5b9f32f5c6459a3cd99e4845b197b6abebdedf61ca3b6c3fe28a082c21612706",
+  "usda_extension/protocol.json": "4f0848189ed70e550fdfc5c169d65dc8aa5befec014a70cbc087d13245231855",
+  "usda_extension/run.py": "d1e37a11ed661ff37bb834a7e681fcab65d259dcb628ea94d45db8190209c821",
+  "usda_extension/tests.py": "93ca90d6af118c1ef05f624da3ac8db70124b0bceac954326f34a6b390e14a2f"
+}
