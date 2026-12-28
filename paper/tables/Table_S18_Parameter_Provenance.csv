@@ -1,0 +1,15 @@
+parameter,value,provenance,interpretation,source
+Demand baseline,40 and 25 L/day,Design choice,"Unit scaling, not observed plant demand",None
+Demand CV,0.2 and 0.5,Design choice,"Moderate/high demand stress, not an empirical estimate",None
+Raw life,5 and 10 days,Design choice with broad literature context,1-30-day retailer range in [14] contextualizes scale; no raw-milk calibration,https://doi.org/10.1016/j.cor.2009.01.017
+Finished life,21 days,Design choice,No product-specific microbiology or thermal model,None
+Supply lead,3 promised days,Design choice,0.6 or 0.3 of raw life,None
+Supply delay,0/1/3 days with 0.80/0.15/0.05 probability,Design choice,Uncertain receipt timing; observer sees promised dates,None
+Capacity ratio,0.75/0.95,Design choice,65 divided by ratio sets capacity; ratio is not realized utilization,None
+Failure probability,0.02/0.12,Design choice,"Full-day failures, low/high disruption stress",None
+Snapshot measurement CV,0/0.15,Design choice,Mean-one quantity error; empirical IRI fractions are not this CV,https://doi.org/10.1287/mnsc.1070.0789
+Purchase batch,50 L,Design choice,About 0.77 baseline demand-day,None
+Risk window and allowance,3 days / 2 forecast-days,Design choice,One-factor checks 2/4 days and 1/3 forecast-days,None
+Coverage,Frozen original weekly coverage,Simulation training result,Common within condition; sensitivity multipliers 0.75/1/1.25,reference/conditions.csv
+Assimilation gain,1.0 or 0.75,Independent simulation training result,"Selected on state MSE only, shared across frequencies",selected_gains.json
+Empirical relevance of inventory error,"Context, no numerical transfer",Published field evidence,Error/audit studies motivate relevance without validating model noise,https://doi.org/10.1111/jbl.70079
