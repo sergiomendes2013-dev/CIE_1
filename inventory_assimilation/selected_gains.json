@@ -1,0 +1,19 @@
+{
+  "gains": {
+    "0.0": 1.0,
+    "0.15": 0.75
+  },
+  "criterion": "mean normalized state squared error, pooled equally across conditions and frequencies",
+  "scales_liters": [
+    65,
+    40,
+    25
+  ],
+  "training_seeds": [
+    800000,
+    800015
+  ],
+  "selection_uses_loss_or_service": false,
+  "shared_gain_for_daily_and_weekly": true,
+  "training_sha256": "c856b73d4fc2ebcc9d71b3fd539ba284f1f8e71af50b9552c0992ccefdd57f74"
+}

@@ -1,0 +1,8 @@
+{
+  "stage": "thresholds",
+  "status": "completed",
+  "policy_runs": 32768,
+  "replications_per_condition": 128,
+  "elapsed_seconds": 134.87691617012024,
+  "source_lock_verified": true
+}

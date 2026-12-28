@@ -1,0 +1,9 @@
+{
+  "protocol.json": "122f2fe1100b7460f6122ab2713a79f4b524483cfc11f98a7bfa74d975331039",
+  "run_observer.py": "438f8ec1e551f007d6f675ae25d747b24446fc89bf229ad842d1fd2a4c146751",
+  "assimilation.py": "0ff42198f9b0503bf8ed7539405b2bf8ba3e07a13ee2d83c845abfba1763878e",
+  "experiment.py": "dd84eebd4c5c66e58bcfbb6fb6dfa94f87b97679a68614398e071eda31c26ad4",
+  "measurement_ablation.py": "3e0def3d0e3babc4779ddea04a0c76d3501c615e24d96dcdeae7dd6b01e2d2ff",
+  "tests.py": "993ae074e005f9d95732c791dd6c10d93143e66484a8bda1c29b8dcbe0329cc6",
+  "selected_gains.json": "85fe160f498d439c2d1047ed2b4608f6b6bbc8d7b913a666a7ed483c77d5a611"
+}

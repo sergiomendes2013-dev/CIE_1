@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "timing": "analytical follow-up after main held-out findings",
+  "paired_paths_per_setting": 200000,
+  "exact_maximum_identity": true,
+  "prefix_monotonicity_for_both_gains": true,
+  "irreversible_at_least_reversible_on_same_path": true,
+  "general_demand_integral_checks": 4,
+  "maximum_standardized_mc_quadrature_discrepancy": 2.3417401375373132,
+  "interpretation": "A sufficient mechanism in a no-flow commitment window; not identification of the factory mechanism."
+}

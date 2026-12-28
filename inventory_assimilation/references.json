@@ -1,0 +1,112 @@
+[
+  {
+    "number": 1,
+    "text": "Nahmias S. Perishable inventory theory: A review. Operations Research. 1982;30(4):680–708.",
+    "doi": "10.1287/opre.30.4.680"
+  },
+  {
+    "number": 2,
+    "text": "Pahl J, Voß S. Integrating deterioration and lifetime constraints in production and supply chain planning: A survey. European Journal of Operational Research. 2014;238(3):654–674.",
+    "doi": "10.1016/j.ejor.2014.01.060"
+  },
+  {
+    "number": 3,
+    "text": "Kritzinger W, Karner M, Traar G, Henjes J, Sihn W. Digital Twin in manufacturing: A categorical literature review and classification. IFAC-PapersOnLine. 2018;51(11):1016–1022.",
+    "doi": "10.1016/j.ifacol.2018.08.474"
+  },
+  {
+    "number": 4,
+    "text": "Jones D, Snider C, Nassehi A, Yon J, Hicks B. Characterising the Digital Twin: A systematic literature review. CIRP Journal of Manufacturing Science and Technology. 2020;29:36–52.",
+    "doi": "10.1016/j.cirpj.2020.02.002"
+  },
+  {
+    "number": 5,
+    "text": "Tan B, Matta A. The digital twin synchronization problem: Framework, formulations, and analysis. IISE Transactions. 2024;56(6):652–665.",
+    "doi": "10.1080/24725854.2023.2253869"
+  },
+  {
+    "number": 6,
+    "text": "Maheshwari P, Kamble S, Belhadi A, Venkatesh M, Abedin MZ. Digital twin-driven real-time planning, monitoring, and controlling in food supply chains. Technological Forecasting and Social Change. 2023;195:122799.",
+    "doi": "10.1016/j.techfore.2023.122799"
+  },
+  {
+    "number": 7,
+    "text": "Huang Y, Ghadge A, Yates N. Implementation of digital twins in the food supply chain: A review and conceptual framework. International Journal of Production Research. 2024;62(17):6400–6426.",
+    "doi": "10.1080/00207543.2024.2305804"
+  },
+  {
+    "number": 8,
+    "text": "Kang Y, Gershwin SB. Information inaccuracy in inventory systems: Stock loss and stockout. IIE Transactions. 2005;37(9):843–859.",
+    "doi": "10.1080/07408170590969861"
+  },
+  {
+    "number": 9,
+    "text": "DeHoratius N, Raman A. Inventory record inaccuracy: An empirical analysis. Management Science. 2008;54(4):627–641.",
+    "doi": "10.1287/mnsc.1070.0789"
+  },
+  {
+    "number": 10,
+    "text": "Agrawal PM, Sharda R. Impact of frequency of alignment of physical and information system inventories on out of stocks: A simulation study. International Journal of Production Economics. 2012;136(1):45–55.",
+    "doi": "10.1016/j.ijpe.2011.09.008"
+  },
+  {
+    "number": 11,
+    "text": "Lee HL, Padmanabhan V, Whang S. Information distortion in a supply chain: The bullwhip effect. Management Science. 1997;43(4):546–558.",
+    "doi": "10.1287/mnsc.43.4.546"
+  },
+  {
+    "number": 12,
+    "text": "Chen F, Drezner Z, Ryan JK, Simchi-Levi D. Quantifying the bullwhip effect in a simple supply chain: The impact of forecasting, lead times, and information. Management Science. 2000;46(3):436–443.",
+    "doi": "10.1287/mnsc.46.3.436.12069"
+  },
+  {
+    "number": 13,
+    "text": "Dejonckheere J, Disney SM, Lambrecht MR, Towill DR. Measuring and avoiding the bullwhip effect: A control theoretic approach. European Journal of Operational Research. 2003;147(3):567–590.",
+    "doi": "10.1016/S0377-2217(02)00369-7"
+  },
+  {
+    "number": 14,
+    "text": "Broekmeulen RACM, van Donselaar KH. A heuristic to manage perishable inventory with batch ordering, positive lead-times, and time-varying demand. Computers & Operations Research. 2009;36(11):3013–3018.",
+    "doi": "10.1016/j.cor.2009.01.017"
+  },
+  {
+    "number": 15,
+    "text": "Sargent RG. Verification and validation of simulation models. Journal of Simulation. 2013;7(1):12–24.",
+    "doi": "10.1057/jos.2012.20"
+  },
+  {
+    "number": 16,
+    "text": "Glasserman P, Yao DD. Some guidelines and guarantees for common random numbers. Management Science. 1992;38(6):884–908.",
+    "doi": "10.1287/mnsc.38.6.884"
+  },
+  {
+    "number": 17,
+    "text": "Dunn OJ. Multiple comparisons among means. Journal of the American Statistical Association. 1961;56(293):52–64.",
+    "doi": "10.1080/01621459.1961.10482090"
+  },
+  {
+    "number": 18,
+    "text": "Lakens D. Equivalence tests: A practical primer for t tests, correlations, and meta-analyses. Social Psychological and Personality Science. 2017;8(4):355–362.",
+    "doi": "10.1177/1948550617697177"
+  },
+  {
+    "number": 19,
+    "text": "Ietto B, Orsini V. A robust observer based algorithm to improve the accuracy of inventory measures in perishable supply chains. IFAC-PapersOnLine. 2025;59(10):346-351.",
+    "doi": "10.1016/j.ifacol.2025.09.060"
+  },
+  {
+    "number": 20,
+    "text": "Akkerman F, Prak D, Mes M. Dynamic reordering and inspection for the multi-item Inventory Record Inaccuracy problem. European Journal of Operational Research. 2025;321(2):428-444.",
+    "doi": "10.1016/j.ejor.2024.09.033"
+  },
+  {
+    "number": 21,
+    "text": "Rekik Y, Oliva R, Syntetos AA, Glock CH. Inventory Record Inaccuracy in Grocery Retailing: Impact of Promotions and Product Perishability, and Targeted Effect of Audits. Journal of Business Logistics. 2026;47(3):e70079.",
+    "doi": "10.1111/jbl.70079"
+  },
+  {
+    "number": 22,
+    "text": "Cannella S, Framinan JM, Bruccoleri M, Barbosa-Povoa AP, Relvas S. The effect of Inventory Record Inaccuracy in Information Exchange Supply Chains. European Journal of Operational Research. 2015;243(1):120-129.",
+    "doi": "10.1016/j.ejor.2014.11.021"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "factory.py": "a3a6b14f2ecec31943d8a1ba4b66cd73be3d4d04b5045d1e30968c0aa191931e",
+  "twin.py": "0335564457bd6048b45c8693da4a956772ba058a7fafc28e38775c4ec54cb44b",
+  "experiment.py": "dd84eebd4c5c66e58bcfbb6fb6dfa94f87b97679a68614398e071eda31c26ad4",
+  "assimilation.py": "0ff42198f9b0503bf8ed7539405b2bf8ba3e07a13ee2d83c845abfba1763878e",
+  "measurement_ablation.py": "3e0def3d0e3babc4779ddea04a0c76d3501c615e24d96dcdeae7dd6b01e2d2ff",
+  "run_observer.py": "438f8ec1e551f007d6f675ae25d747b24446fc89bf229ad842d1fd2a4c146751",
+  "reference/conditions.csv": "c5b6dc694791da609ecba820aadbf80075765e8e0bc0e755caccefa4432c8614",
+  "selected_gains.json": "85fe160f498d439c2d1047ed2b4608f6b6bbc8d7b913a666a7ed483c77d5a611"
+}

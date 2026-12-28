@@ -1,0 +1,8 @@
+{
+  "stage": "validation",
+  "status": "completed",
+  "policy_runs": 8192,
+  "replications_per_condition": 32,
+  "elapsed_seconds": 30.682357788085938,
+  "source_lock_verified": true
+}

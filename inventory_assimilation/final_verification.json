@@ -1,0 +1,76 @@
+{
+  "all_six_stage_source_locks": {
+    "training": true,
+    "validation": true,
+    "test": true,
+    "thresholds": true,
+    "robustness": true,
+    "ablation": true
+  },
+  "pre_evaluation_lock_verified": true,
+  "analysis_lock_verified": true,
+  "factory_policy_runs": 260096,
+  "stages": [
+    {
+      "stage": "training",
+      "status": "completed",
+      "policy_runs": 10240,
+      "replications_per_condition": 16,
+      "elapsed_seconds": 46.458515882492065,
+      "source_lock_verified": true
+    },
+    {
+      "stage": "validation",
+      "status": "completed",
+      "policy_runs": 8192,
+      "replications_per_condition": 32,
+      "elapsed_seconds": 30.682357788085938,
+      "source_lock_verified": true
+    },
+    {
+      "stage": "test",
+      "status": "completed",
+      "policy_runs": 131072,
+      "replications_per_condition": 512,
+      "elapsed_seconds": 485.6083011627197,
+      "source_lock_verified": true
+    },
+    {
+      "stage": "thresholds",
+      "status": "completed",
+      "policy_runs": 32768,
+      "replications_per_condition": 128,
+      "elapsed_seconds": 134.87691617012024,
+      "source_lock_verified": true
+    },
+    {
+      "stage": "robustness",
+      "status": "completed",
+      "policy_runs": 61440,
+      "replications_per_condition": 128,
+      "elapsed_seconds": 283.97091150283813,
+      "source_lock_verified": true
+    },
+    {
+      "stage": "ablation",
+      "status": "completed",
+      "policy_runs": 16384,
+      "replications_per_condition": 128,
+      "elapsed_seconds": 66.48762154579163,
+      "source_lock_verified": true
+    }
+  ],
+  "toy": {
+    "status": "passed",
+    "timing": "analytical follow-up after main held-out findings",
+    "paired_paths_per_setting": 200000,
+    "exact_maximum_identity": true,
+    "prefix_monotonicity_for_both_gains": true,
+    "irreversible_at_least_reversible_on_same_path": true,
+    "general_demand_integral_checks": 4,
+    "maximum_standardized_mc_quadrature_discrepancy": 2.3417401375373132,
+    "interpretation": "A sufficient mechanism in a no-flow commitment window; not identification of the factory mechanism."
+  },
+  "references": 22,
+  "public_repository_created": false
+}
